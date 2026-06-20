@@ -1,0 +1,6 @@
+framework module Pods_TwinRealms {
+  umbrella header "Pods-TwinRealms-umbrella.h"
+
+  export *
+  module * { export * }
+}
